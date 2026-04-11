@@ -1,5 +1,8 @@
 📊 Super Store Annual Report 
 
+<img width="1322" height="722" alt="image" src="https://github.com/user-attachments/assets/ff160dcd-d474-4942-a17f-fd731cf64857" />
+
+
 📌 Overview
 This project presents an interactive Excel dashboard built to analyze and visualize the Super Store Annual Report for 2022.
 It provides insights into sales performance, customer demographics, order distribution, and channel performance.
