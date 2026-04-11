@@ -1,6 +1,7 @@
 📊 Super Store Annual Report 
 
-<img width="1322" height="722" alt="image" src="https://github.com/user-attachments/assets/ff160dcd-d474-4942-a17f-fd731cf64857" />
+<img width="1322" height="722" alt="image" src="https://github.com/user-attachments/assets/025371ba-6482-488e-9924-2686af1d0688" />
+
 
 
 📌 Overview
